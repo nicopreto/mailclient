@@ -1,0 +1,67 @@
+# ===============================
+# Android Studio / IntelliJ
+# ===============================
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Android Studio captures & logs
+captures/
+logcat.txt
+
+# ===============================
+# Gradle
+# ===============================
+.gradle/
+build/
+**/build/
+
+# Local Gradle config (do not commit)
+local.properties
+
+# ===============================
+# Kotlin / Java
+# ===============================
+*.class
+*.jar
+
+# ===============================
+# Android generated files
+# ===============================
+*.apk
+*.aab
+*.dex
+*.idsig
+
+# ===============================
+# OS-specific
+# ===============================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ===============================
+# Emulator / Device
+# ===============================
+*.hprof
+
+# ===============================
+# Secrets / local config
+# ===============================
+keystore.properties
+*.keystore
+*.jks
+
+# ===============================
+# Temporary / cache
+# ===============================
+.tmp/
+.cache/
+
+# ===============================
+# ❗ IMPORTANT: Room schema export
+# ===============================
+# DO NOT ignore schemas — we WANT these committed
+#!app/schemas/
